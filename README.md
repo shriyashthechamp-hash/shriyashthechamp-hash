@@ -136,19 +136,6 @@
 - **Architecture Study:** Exploring production codebases across ecosystems such as `next.js` and `editor.js` to sharpen system design, testing discipline, and maintainer ergonomics.
 - **Contribution Focus:** Working toward upstream contributions in developer tools, agentic AI workflows, and full-stack TypeScript/Python infrastructure.
 
-<a id="achievements"></a>
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/generated/headings/achievements-light.svg" />
-  <img src="./assets/generated/headings/achievements-dark.svg" width="100%" alt="ACHIEVEMENTS" />
-</picture>
-
-| Event | Recognition | Context |
-| :--- | :--- | :--- |
-| **Smart India Hackathon** | **Winner** | *AstraBin* |
-| **Impact India Hackathon** | **Winner** | National hackathon build |
-| **Construct 2.0** | **People's Choice Award** | Product & engineering showcase |
-| **Ctrl + Space Hackathon** | **Top 5** | Finalist placement |
-
 <a id="connect"></a>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/generated/headings/connect-light.svg" />

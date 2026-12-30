@@ -27,7 +27,6 @@ SECTIONS = [
     ("tech-stack", "TECH STACK"),
     ("activity", "ACTIVITY"),
     ("open-source", "OPEN SOURCE"),
-    ("achievements", "ACHIEVEMENTS"),
     ("connect", "CONNECT"),
 ]
 
