@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 68" width="960" height="68" role="img" aria-label="Shriyash Deshmukh — Pune, India — Pixel-art GitHub Profile">
+  <style>
+    .y-pulse { animation: yp 3.2s ease-in-out infinite; }
+    @keyframes yp { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    @media (prefers-reduced-motion: reduce) { .y-pulse { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="959" height="67" rx="12" fill="#161B22" stroke="#272C35" stroke-width="1" />
+  <g fill="#64B75D" shape-rendering="crispEdges" class="y-pulse"><rect x="28" y="23" width="3" height="3" /><rect x="46" y="23" width="3" height="3" /><rect x="28" y="26" width="3" height="3" /><rect x="31" y="26" width="3" height="3" /><rect x="43" y="26" width="3" height="3" /><rect x="46" y="26" width="3" height="3" /><rect x="31" y="29" width="3" height="3" /><rect x="34" y="29" width="3" height="3" /><rect x="40" y="29" width="3" height="3" /><rect x="43" y="29" width="3" height="3" /><rect x="34" y="32" width="3" height="3" /><rect x="37" y="32" width="3" height="3" /><rect x="40" y="32" width="3" height="3" /><rect x="37" y="35" width="3" height="3" /><rect x="37" y="38" width="3" height="3" /><rect x="37" y="41" width="3" height="3" /></g>
+  <text x="64" y="38" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.2">SHRIYASH DESHMUKH  ·  PUNE, INDIA</text>
+  <text x="932" y="38" text-anchor="end" fill="#9298A0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.0">AUTOMATED PIXEL-ART PROFILE  ·  LIVE GITHUB DATA</text>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "username": "shriyashthechamp-hash",
+  "total_bytes": 7596740,
+  "languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 4807304,
+      "percentage": 63.28,
+      "color": "#3178c6"
+    },
+    {
+      "name": "Python",
+      "bytes": 1910225,
+      "percentage": 25.15,
+      "color": "#3572A5"
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 320194,
+      "percentage": 4.21,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "CSS",
+      "bytes": 298792,
+      "percentage": 3.93,
+      "color": "#663399"
+    },
+    {
+      "name": "HTML",
+      "bytes": 137523,
+      "percentage": 1.81,
+      "color": "#e34c26"
+    },
+    {
+      "name": "Astro",
+      "bytes": 61578,
+      "percentage": 0.81,
+      "color": "#ff5a03"
+    },
+    {
+      "name": "Jupyter Notebook",
+      "bytes": 39619,
+      "percentage": 0.52,
+      "color": "#DA5B0B"
+    }
+  ],
+  "fetched_at": "2026-12-30T06:19:35Z"
+}

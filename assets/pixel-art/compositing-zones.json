@@ -1,0 +1,44 @@
+{
+  "canvas": {
+    "width": 960,
+    "height": 496
+  },
+  "monitor_screen": {
+    "x": 337,
+    "y": 160,
+    "width": 294,
+    "height": 125
+  },
+  "monitor_fill_hex": "#091B36",
+  "name_placard": {
+    "x": 306,
+    "y": 45,
+    "width": 354,
+    "height": 65
+  },
+  "placard_fill_hex": "#F6E6CF",
+  "upper_shelf": {
+    "x": 701,
+    "y": 193,
+    "width": 231,
+    "height": 12
+  },
+  "lower_shelf": {
+    "x": 704,
+    "y": 271,
+    "width": 228,
+    "height": 14
+  },
+  "coffee_mug": {
+    "x": 621,
+    "y": 302,
+    "width": 44,
+    "height": 35
+  },
+  "sleeping_cat": {
+    "x": 769,
+    "y": 396,
+    "width": 137,
+    "height": 68
+  }
+}

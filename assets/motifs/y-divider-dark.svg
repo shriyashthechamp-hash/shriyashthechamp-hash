@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 26" width="960" height="26" role="presentation" aria-hidden="true">
+  <style>
+    .y-pulse { animation: yp 3.4s ease-in-out infinite; }
+    @keyframes yp { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    @media (prefers-reduced-motion: reduce) { .y-pulse { animation: none; } }
+  </style>
+  <line x1="2" y1="13" x2="454" y2="13" stroke="#272C35" stroke-width="1.5" stroke-dasharray="5 6" />
+  <g fill="#64B75D" shape-rendering="crispEdges" class="y-pulse"><rect x="473" y="6" width="2" height="2" /><rect x="485" y="6" width="2" height="2" /><rect x="473" y="8" width="2" height="2" /><rect x="475" y="8" width="2" height="2" /><rect x="483" y="8" width="2" height="2" /><rect x="485" y="8" width="2" height="2" /><rect x="475" y="10" width="2" height="2" /><rect x="477" y="10" width="2" height="2" /><rect x="481" y="10" width="2" height="2" /><rect x="483" y="10" width="2" height="2" /><rect x="477" y="12" width="2" height="2" /><rect x="479" y="12" width="2" height="2" /><rect x="481" y="12" width="2" height="2" /><rect x="479" y="14" width="2" height="2" /><rect x="479" y="16" width="2" height="2" /><rect x="479" y="18" width="2" height="2" /></g>
+  <line x1="506" y1="13" x2="958" y2="13" stroke="#272C35" stroke-width="1.5" stroke-dasharray="5 6" />
+</svg>

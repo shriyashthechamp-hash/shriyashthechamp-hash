@@ -1,0 +1,42 @@
+[
+  {
+    "id": "haq",
+    "repo": "HAQ_CONST",
+    "title": "HAQ — Benefits, Unlocked",
+    "description": "Voice-first, multilingual welfare navigation (Marathi, Hindi, English) for Pune construction workers & MAHABOCW.",
+    "sprite": "assets/pixel-art/project-sprites/haq.png",
+    "accent": "#34D399"
+  },
+  {
+    "id": "forge-sentinel",
+    "repo": "TrueForge",
+    "title": "FORGE//SENTINEL",
+    "description": "Repository-intelligent, safety-first AI coding agent for VS Code with verified edits & 39/39 Vitest checks.",
+    "sprite": "assets/pixel-art/project-sprites/forge-sentinel.png",
+    "accent": "#38BDF8"
+  },
+  {
+    "id": "vyra",
+    "repo": "VYRA",
+    "title": "VYRA — Acoustic Intelligence",
+    "description": "Paralinguistic state detection from voice acoustics for responsible BFSI debt collections (Perfios × IITB).",
+    "sprite": "assets/pixel-art/project-sprites/vyra.png",
+    "accent": "#A78BFA"
+  },
+  {
+    "id": "drishti",
+    "repo": "SIH_26126",
+    "title": "DRISHTI — Autonomous Nav",
+    "description": "Explainable camera-first outdoor navigation turning SegFormer-B0 terrain masks into A* path planning (26.2 FPS).",
+    "sprite": "assets/pixel-art/project-sprites/drishti.png",
+    "accent": "#2DD4BF"
+  },
+  {
+    "id": "anvay",
+    "repo": "SIH2026",
+    "title": "ANVAY — Vehicle Intelligence",
+    "description": "Distributed multi-camera YOLOv11 vehicle detection, Indian license plate OCR & cross-camera edge tracking.",
+    "sprite": "assets/pixel-art/project-sprites/anvay.png",
+    "accent": "#FBBF24"
+  }
+]
