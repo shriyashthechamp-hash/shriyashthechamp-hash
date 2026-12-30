@@ -1,211 +1,204 @@
-# 👋 Hey, I'm Shriyash Deshmukh
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="Shriyash Deshmukh — Product-Focused Full-Stack &amp; AI/ML Engineer" />
+</picture>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=800&lines=AI%2FML+%7C+Full-Stack+Engineer;Building+AI-powered+products;Computer+Vision+%7C+Intelligent+Automation;Turning+ideas+into+working+products;Always+building.+Always+learning." alt="Typing SVG" />
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=shriyashthechamp-hash&style=for-the-badge&color=161616&label=PROFILE+VIEWS" />
-
-</div>
-
----
-
-I build **AI-powered products, computer vision systems, intelligent automation workflows, and scalable full-stack applications.**
-
-I'm especially interested in the space where **AI × software engineering × real-world products** meet.
-
-### 🚀 What I'm Working Toward
-
-- 🧠 Building production-ready AI/ML systems
-- 👁️ Exploring computer vision & intelligent perception
-- ⚙️ Designing scalable backend architectures
-- 🛠️ Turning prototypes into usable products
-- 🧩 Solving problems through engineering rather than just theory
-- 📈 Preparing for high-impact software & AI/ML internships
+<p align="center">
+  <a href="https://github.com/shriyashthechamp-hash"><strong>GitHub</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/shriyash-deshmukh-b74b1937a/"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#project-atlas">Project Atlas</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#featured-engineering-work">Featured Work</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#engineering-activity">Activity</a>
+</p>
 
 ---
 
-## ⚡ What I Build
+### Overview
+
+I'm **Shriyash Deshmukh**, a B.Tech Computer Science (AI/ML) student at **Newton School of Technology, Pune** (Class of 2029).
+
+I care less about shipping isolated demos and more about building software that holds up under real-world constraints — multilingual voice interfaces for construction workers, repository-aware AI coding agents, perception-to-planning vision pipelines, and modular full-stack applications.
+
+My engineering approach starts with understanding the problem deeply, designing clean system boundaries, verifying behavior with automated tests, and iterating until the product feels effortless to use. Right now, I'm focused on **agentic AI systems**, **backend architecture**, and **contributing meaningfully to open-source ecosystems**.
+
+---
+
+### Project Atlas
+
+A live visual map of my public repositories, clustered by language and project structure.
+
+<a href="https://github.com/shriyashthechamp-hash?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=shriyashthechamp-hash&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226546857%3Fv%3D4&amp;mode=light&amp;v=2026-11-11" />
+    <img src="https://www.gitskins.com/api/section/map-graph?username=shriyashthechamp-hash&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226546857%3Fv%3D4&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Visual repository map of shriyashthechamp-hash's public GitHub projects" />
+  </picture>
+</a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=shriyashthechamp-hash&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=shriyashthechamp-hash&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Language legend for the repository map" />
+</picture>
+
+<br />
+
+| Domain | Repositories | Focus |
+| :--- | :--- | :--- |
+| **AI & Agentic Systems** | [`TrueForge`](https://github.com/shriyashthechamp-hash/TrueForge) · [`VYRA`](https://github.com/shriyashthechamp-hash/VYRA) · [`PRECEDENT`](https://github.com/shriyashthechamp-hash/PRECEDENT) | Coding agents, acoustic paralinguistics, institutional RFP memory |
+| **Computer Vision & 3D** | [`SIH_26126`](https://github.com/shriyashthechamp-hash/SIH_26126) · [`SIH2026`](https://github.com/shriyashthechamp-hash/SIH2026) · [`NAMMA_SPACE`](https://github.com/shriyashthechamp-hash/NAMMA_SPACE) | Terrain navigation, multi-camera OCR & tracking, 3D reconstruction |
+| **Full-Stack Products** | [`HAQ_CONST`](https://github.com/shriyashthechamp-hash/HAQ_CONST) · [`Campusly`](https://github.com/Parth-2257/campusly) · [`COGNIQ`](https://github.com/shriyashthechamp-hash/COGNIQ) | Civic-tech mobile apps, collaborative campus PWA, learning analytics |
+| **Creative & Design Eng.** | [`Maths_Animation_Vide`](https://github.com/shriyashthechamp-hash/Maths_Animation_Vide) · [`NPM_TESTING`](https://github.com/shriyashthechamp-hash/NPM_TESTING) | Programmatic math films in Remotion, design system experimentation |
+
+---
+
+### Featured Engineering Work
 
 <table>
-<tr>
-<td width="50%">
+  <tr>
+    <td width="50%" valign="top">
+      <sub>FULL-STACK · CIVIC TECH · VOICE AI</sub><br />
+      <strong><a href="https://github.com/shriyashthechamp-hash/HAQ_CONST">HAQ — Benefits, Unlocked</a></strong>
+      <p>Voice-first, multilingual (Marathi, Hindi, English) welfare platform helping construction workers in Pune navigate MAHABOCW registration, renewals, document eligibility, and offline checklists.</p>
+      <p><strong>Role:</strong> End-to-end mobile &amp; API monorepo, Marathi voice flow, and Android release builds.</p>
+      <code>React Native</code> · <code>Expo</code> · <code>TypeScript</code> · <code>Express</code> · <code>Prisma</code> · <code>PostgreSQL</code> · <code>Sarvam AI</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub>AI CODING AGENT · DEVELOPER TOOLS</sub><br />
+      <strong><a href="https://github.com/shriyashthechamp-hash/TrueForge">FORGE//SENTINEL</a></strong>
+      <p>Repository-intelligent, safety-first AI coding agent for Visual Studio Code built for Techfest IIT Bombay × TrueFoundry Forge-a-thon. Understands repository context before planning and applying verified edits.</p>
+      <p><strong>Highlights:</strong> Audited security posture, Flask benchmark verification, and 39/39 passing Vitest checks.</p>
+      <code>TypeScript</code> · <code>VS Code API</code> · <code>Gemini</code> · <code>Vitest</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>ACOUSTIC ML · RESPONSIBLE AI</sub><br />
+      <strong><a href="https://github.com/shriyashthechamp-hash/VYRA">VYRA — Acoustic Intelligence</a></strong>
+      <p>Paralinguistic state detection from voice acoustics rather than transcripts, built for responsible BFSI debt collections (Perfios × IIT Bombay Techfest 2026) to surface borrower distress while keeping humans accountable.</p>
+      <p><strong>Architecture:</strong> Modular audio feature extraction, safety policy layer, evaluation harness, and web dashboard.</p>
+      <code>Python</code> · <code>Audio ML</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Tailwind CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub>COMPUTER VISION · AUTONOMOUS SYSTEMS</sub><br />
+      <strong><a href="https://github.com/shriyashthechamp-hash/SIH_26126">DRISHTI — Autonomous Navigation</a></strong>
+      <p>Explainable, camera-first outdoor navigation prototype (SIH 2026 · BEL) converting 6-class semantic terrain segmentation into continuous traversability costmaps and A* path planning.</p>
+      <p><strong>Benchmarks:</strong> 26.2 FPS (38.2 ms) live 4-panel telemetry pipeline with 19/19 passing automated tests.</p>
+      <code>Python</code> · <code>PyTorch</code> · <code>SegFormer-B0</code> · <code>TypeScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>DISTRIBUTED VISION · REAL-TIME</sub><br />
+      <strong><a href="https://github.com/shriyashthechamp-hash/SIH2026">ANVAY — Multi-Camera Intelligence</a></strong>
+      <p>Distributed multi-camera vehicle intelligence system for real-time vehicle detection, Indian license plate OCR, colour &amp; attribute extraction, and cross-camera tracking across edge nodes.</p>
+      <p><strong>Architecture:</strong> Multi-node camera ingestion, FastAPI WebSocket streaming server, and live operator dashboard.</p>
+      <code>Python</code> · <code>FastAPI</code> · <code>YOLOv11</code> · <code>OpenCV</code> · <code>WebSockets</code> · <code>TypeScript</code> · <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub>COLLABORATIVE FULL-STACK · PWA</sub><br />
+      <strong><a href="https://github.com/Parth-2257/campusly">Campusly</a></strong>
+      <p>Modular Progressive Web App campus super-app engineered collaboratively by a student team for students, faculty, staff, and administrators with bilingual support and real-time updates.</p>
+      <p><strong>Contribution:</strong> Built the Exams &amp; Results, Fee Payment, and Digital ID Card modules (<a href="https://github.com/Parth-2257/campusly/pull/13">PR #13</a>).</p>
+      <code>React 19</code> · <code>Vite</code> · <code>TypeScript</code> · <code>Node.js</code> · <code>Express</code> · <code>Prisma</code> · <code>PostgreSQL</code> · <code>Redis</code>
+    </td>
+  </tr>
+</table>
 
-### 🤖 AI / ML
+#### Also Notable & In Development
 
-Building intelligent systems using:
+| Project | Summary | Stack / Status |
+| :--- | :--- | :--- |
+| [**PRECEDENT**](https://github.com/shriyashthechamp-hash/PRECEDENT) | AI-native institutional memory platform for enterprise RFPs and vendor assessments — tracks *why* answers changed and blocks contradictory commitments. | `Next.js` · `TypeScript` · `Python` · [Live Demo](https://precedent-sand-eight.vercel.app) |
+| [**NAMMA SPACE**](https://github.com/shriyashthechamp-hash/NAMMA_SPACE) | End-to-end indoor 3D reconstruction and interactive spatial exploration (IIT Bombay Techfest Round 1). | `Python` · `TypeScript` · `SfM` · `Gaussian Splatting` · `WebGL` |
+| [**The Matrix Effect**](https://github.com/shriyashthechamp-hash/Maths_Animation_Vide) | 5-minute 1080p animated linear algebra film explaining basis vectors, shear transformations, and linearity axioms entirely in code. | `TypeScript` · `Remotion` |
+| **KOSHA** *(Private / In Development)* | AI-native Business Operating System for Indian SMEs built around a shared Business Brain coordinating specialised agents across sales, Sarvam voice support, operations, and finance. | `Agentic AI` · `Sarvam Voice` · *Not yet public* |
 
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- NLP
-- Generative AI
-- Model inference pipelines
+---
 
-</td>
+### Technical Arsenal
 
-<td width="50%">
+Technologies verified across my public repositories and active builds.
 
-### 🌐 Full-Stack
+| Area | Stack |
+| :--- | :--- |
+| **Languages** | `Python` · `TypeScript` · `JavaScript` · `SQL` |
+| **Frontend & Mobile** | `React` · `Next.js` · `React Native` · `Expo` · `Vite` · `Tailwind CSS` |
+| **Backend & APIs** | `Node.js` · `Express` · `FastAPI` · `REST APIs` · `WebSockets` |
+| **Databases & Caching** | `PostgreSQL` · `Prisma ORM` · `Redis` |
+| **AI / ML & Vision** | `PyTorch` · `YOLOv11` · `OpenCV` · `SegFormer` · `LLM & Agent Workflows` · `Sarvam AI` · `Groq` |
+| **Tooling & Infra** | `Git` · `GitHub` · `Docker` · `Vitest` · `Vercel` · `Render` |
 
-Building complete products with:
+---
 
-- React / Next.js
-- Node.js / Express
-- FastAPI
-- REST APIs
-- PostgreSQL / MongoDB
-- Cloud deployments
+### Open-Source Journey
 
-</td>
-</tr>
+I treat open-source software as both a classroom and a responsibility. My focus right now is moving from collaborative team repositories to consistent upstream contributions:
 
-<tr>
-<td width="50%">
+- **Collaborative Engineering:** Shipping scoped, reviewable feature pull requests on multi-contributor repositories such as [`Parth-2257/campusly`](https://github.com/Parth-2257/campusly/pull/13) and [`Architap18/TripNest`](https://github.com/Architap18/TripNest/pull/1).
+- **Codebase Study:** Reading and experimenting with production architectures across projects like `next.js` and `editor.js` to understand large-scale design decisions, testing discipline, and maintainer workflows.
+- **Target Ecosystems:** Actively looking to contribute to developer infrastructure, AI/agent tooling, and full-stack TypeScript/Python libraries where clear tests, documentation, and bug fixes make an immediate difference.
 
-### 👁️ Computer Vision
+---
 
-Interested in:
+### Achievements & Recognition
 
-- Object Detection
-- OCR
-- Vehicle / Person Tracking
-- Image Processing
-- Video Analytics
-- Real-time vision systems
+| Event | Recognition | Context |
+| :--- | :--- | :--- |
+| **Smart India Hackathon** | **Winner** | *AstraBin* |
+| **Impact India Hackathon** | **Winner** | National hackathon build |
+| **Construct 2.0** | **People's Choice Award** | Product & engineering showcase |
+| **Ctrl + Space Hackathon** | **Top 5** | Finalist placement |
 
-</td>
+---
 
-<td width="50%">
+### Engineering Activity
 
-### ⚙️ Product Engineering
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=shriyashthechamp-hash&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=shriyashthechamp-hash&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Last 26 weeks of GitHub contributions, streak, and yearly activity log for shriyashthechamp-hash" />
+</picture>
 
-Focused on:
+<br />
 
-- Automation
-- Developer tools
-- AI agents
-- System design
-- Rapid prototyping
-- Production engineering
-
-</td>
-</tr>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shriyashthechamp-hash&amp;theme=default" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shriyashthechamp-hash&amp;theme=github_dark" width="100%" alt="Repositories per language for shriyashthechamp-hash" />
+      </picture>
+    </td>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=shriyashthechamp-hash&amp;theme=default&amp;hide_border=true&amp;background=FFFFFF&amp;ring=1F2328&amp;fire=1F2328&amp;currStreakLabel=656D76&amp;sideLabels=656D76&amp;dates=656D76&amp;currStreakNum=1F2328&amp;sideNums=1F2328&amp;stroke=D0D7DE" />
+        <img src="https://streak-stats.demolab.com/?user=shriyashthechamp-hash&amp;theme=dark&amp;hide_border=true&amp;background=0D1117&amp;ring=E6EDF3&amp;fire=E6EDF3&amp;currStreakLabel=8B949E&amp;sideLabels=8B949E&amp;dates=6E7681&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;stroke=21262D" width="100%" alt="GitHub contribution streak statistics for shriyashthechamp-hash" />
+      </picture>
+    </td>
+  </tr>
 </table>
 
 ---
 
-# 🛠️ Tech Stack
+### Currently Exploring
 
-### 👨‍💻 Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp,html,css" />
-</p>
-
-### 🧠 AI / Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white"/>
-</p>
-
-### 🌐 Full-Stack & Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,vite" />
-</p>
-
-### 🗄️ Databases & Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,aws,azure,vercel,netlify" />
-</p>
-
-### 🔧 Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,notion" />
-</p>
-
-### 🎨 Design & Creative
-
-<p>
-<img src="https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-</p>
+- **AI Engineering & Agentic Systems** — Multi-agent coordination, tool-use reliability, and evaluation harnesses.
+- **Full-Stack Product Architecture** — End-to-end systems that bridge mobile/web UX with low-latency backends.
+- **Backend & Distributed Systems** — Caching, WebSocket pipelines, resilient API design, and database modeling.
+- **Open-Source Contributions** — Contributing clean, well-tested improvements to developer tools and AI ecosystems.
+- **Competitive Hackathons** — Rapidly validating hard technical ideas under real-world constraints.
 
 ---
 
-# 📊 GitHub Analytics
+<p align="center">
+  <strong>Connect</strong><br />
+  <a href="https://github.com/shriyashthechamp-hash">GitHub</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/shriyash-deshmukh-b74b1937a/">LinkedIn</a>
+</p>
 
-<div align="center">
-
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shriyashthechamp-hash&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img width="75%" src="https://streak-stats.demolab.com/?user=shriyashthechamp-hash&theme=transparent&hide_border=true" />
-
-</div>
-
----
-
-# 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
-
-</div>
-
----
-
-# 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/shriyash-deshmukh-b74b1937a/">
-<img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000"/>
-</a>
-
-<a href="https://instagram.com/shriyash9080">
-<img src="https://img.shields.io/badge/Instagram-FFFFFF?style=for-the-badge&logo=instagram&logoColor=000000"/>
-</a>
-
-<a href="mailto:shriyashdeshmukh01@gmail.com">
-<img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000"/>
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-### 💭 "Build things that make you curious."
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=00A3FF"/>
-
-</div>
-
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║                    KEEP BUILDING 🚀                         ║
-╚══════════════════════════════════════════════════════════════╝
--->
+<p align="center">
+  <sub>Shriyash Deshmukh · Pune, India · Built for clarity, not clutter.</sub>
+</p>
