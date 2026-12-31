@@ -1,17 +1,17 @@
 {
   "username": "shriyashthechamp-hash",
-  "total_bytes": 7645530,
+  "total_bytes": 7646551,
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 4807304,
-      "percentage": 62.88,
+      "percentage": 62.87,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 1959015,
-      "percentage": 25.62,
+      "bytes": 1960036,
+      "percentage": 25.63,
       "color": "#3572A5"
     },
     {
@@ -45,5 +45,5 @@
       "color": "#DA5B0B"
     }
   ],
-  "fetched_at": "2026-12-31T04:25:56Z"
+  "fetched_at": "2026-12-31T06:33:48Z"
 }
