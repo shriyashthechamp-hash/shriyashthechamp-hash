@@ -49,9 +49,13 @@ def build_monitor_frames(
     single_h = max(len(lines) * line_h, body_h)
     strip = Image.new("RGB", (mw, single_h * 2), bg_rgb)
     sdraw = ImageDraw.Draw(strip)
+    # 1-bit crisp bitmap mode eliminates dark anti-alias dimming on small terminal text
+    sdraw.fontmode = "1"
 
-    repo_color = (100, 183, 93)   # #64B75D terminal green
-    msg_color = (135, 199, 171)   # #87C7AB mint terminal text
+    repo_color = (126, 221, 160)   # #7EDDA0 highlighted repository names
+    msg_color = (100, 217, 138)    # #64D98A vivid primary commit text
+    header_color = (232, 240, 232) # #E8F0E8 bright terminal command header
+    cursor_color = (100, 255, 139) # #64FF8B luminous terminal cursor
 
     for copy_idx in range(2):
         base_y = copy_idx * single_h
@@ -72,6 +76,7 @@ def build_monitor_frames(
     for f_idx in range(num_frames):
         frame = Image.new("RGB", (mw, mh), bg_rgb)
         fdraw = ImageDraw.Draw(frame)
+        fdraw.fontmode = "1"
 
         # Scroll offset wraps cleanly over single_h
         offset_y = int((f_idx * single_h) / num_frames)
@@ -80,15 +85,15 @@ def build_monitor_frames(
 
         # Pinned terminal header bar
         fdraw.rectangle([0, 0, mw - 1, header_h], fill=bg_rgb)
-        fdraw.text((pad_x, 6), prompt_text, font=font_header, fill=(236, 233, 225))
+        fdraw.text((pad_x, 6), prompt_text, font=font_header, fill=header_color)
         # Subtle blinking block cursor (toggles calmly every 6 frames)
         if (f_idx // 6) % 2 == 0:
             cx = pad_x + int(fdraw.textlength(prompt_text, font=font_header)) + 5
-            fdraw.rectangle([cx, 7, cx + 6, 17], fill=repo_color)
+            fdraw.rectangle([cx, 7, cx + 6, 17], fill=cursor_color)
         # Hairline divider under prompt
-        fdraw.line([(pad_x, header_h - 1), (mw - pad_x, header_h - 1)], fill=(23, 50, 89), width=1)
+        fdraw.line([(pad_x, header_h - 1), (mw - pad_x, header_h - 1)], fill=(34, 74, 122), width=1)
 
-        # Subtle bottom fade mask (2px) so lines exit smoothly
+        # Clean bottom margin mask so lines clip cleanly inside the monitor bezel
         fdraw.rectangle([0, mh - 4, mw - 1, mh - 1], fill=bg_rgb)
         frames.append(frame)
 

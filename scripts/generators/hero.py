@@ -111,11 +111,28 @@ def generate_hero() -> dict[str, str | int]:
     mon = zones["monitor_screen"]
     monitor_frames = build_monitor_frames(commits_data, zones, num_frames=num_frames)
 
-    # Build a shared 64-color palette from the first composited frame for crisp, compact GIF encoding
+    # Build a shared 96-color palette with exact luminous terminal colors pinned
+    # so GIF quantization never dulls or shifts the terminal text colors.
     first_full = base.copy()
     first_full.paste(monitor_frames[0], (mon["x"], mon["y"]))
     _draw_cat_z(first_full, zones, 10, num_frames)
-    palette_ref = first_full.quantize(colors=64, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    base_q = first_full.quantize(colors=88, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    pinned_rgb = [
+        (9, 27, 54),      # #091B36 monitor screen bg
+        (100, 217, 138),  # #64D98A primary commit text
+        (126, 221, 160),  # #7EDDA0 highlighted repo names
+        (232, 240, 232),  # #E8F0E8 terminal command/header
+        (100, 255, 139),  # #64FF8B luminous cursor
+        (34, 74, 122),    # divider under prompt
+        (152, 166, 188),  # cat Z bright
+        (118, 130, 152),  # cat Z mid
+    ]
+    pal = list(base_q.getpalette()[: 88 * 3])
+    for rgb in pinned_rgb:
+        pal.extend(rgb)
+    pal.extend([0] * (768 - len(pal)))
+    palette_ref = Image.new("P", (1, 1))
+    palette_ref.putpalette(pal)
 
     quantized_frames: list[Image.Image] = []
     preview_frame: Image.Image | None = None

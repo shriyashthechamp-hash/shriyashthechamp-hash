@@ -115,13 +115,6 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shriyashthechamp-hash/shriyashthechamp-hash/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/shriyashthechamp-hash/shriyashthechamp-hash/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution grid snake for shriyashthechamp-hash" />
-</picture>
-
-<br />
-
-<picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=shriyashthechamp-hash&amp;bg_color=F6F8FA&amp;color=57606A&amp;line=1A7F37&amp;point=1F2328&amp;area=true&amp;area_color=1A7F37&amp;hide_border=true" />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=shriyashthechamp-hash&amp;bg_color=161B22&amp;color=9298A0&amp;line=64B75D&amp;point=FFFFFF&amp;area=true&amp;area_color=64B75D&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph for shriyashthechamp-hash" />
 </picture>
